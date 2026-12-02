@@ -92,7 +92,7 @@ streamlit run app.py
 
 ## 🌐 Live Application
 
-**Streamlit App:** Add your deployed Streamlit application URL here.
+**Streamlit App: https://fake-news-detector-1-e3i9.onrender.com
 
 ## 📈 Model Information
 
@@ -108,7 +108,7 @@ This application is an educational machine learning project. Its predictions are
 
 **Your Name**
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+GitHub: [Your GitHub Profile](https://github.com/krishnagarg2710)
 
 ---
 
